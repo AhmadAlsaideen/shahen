@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "937899982839",
+    "project_id": "shahen-590b9",
+    "storage_bucket": "shahen-590b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:937899982839:android:2d48e14c8c070766a778f2",
+        "android_client_info": {
+          "package_name": "com.example.shahen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB52oVE8O_LQEihI0hn0rd5U2iAxPdwt0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
